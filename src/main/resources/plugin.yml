@@ -1,0 +1,20 @@
+name: Skupshik
+version: '1.0'
+main: me.skupshik.Skupshik
+api-version: '1.21'
+depend: [Vault]
+commands:
+  skupshik:
+    description: Открыть скупщика
+    aliases: [sk, seller]
+    permission: skupshik.use
+  skupshikreload:
+    description: Перезагрузить цены
+    permission: skupshik.reload
+permissions:
+  skupshik.use:
+    default: true
+  skupshik.auto:
+    default: true
+  skupshik.reload:
+    default: op

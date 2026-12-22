@@ -1,0 +1,60 @@
+# Интервал автоскупки в тиках (20 тиков = 1 секунда)
+auto-interval: 40
+
+# Цены за 1 штуку. Название предмета = Material из Bukkit.
+# В одной категории помещается до 45 предметов.
+categories:
+  farm:
+    name: "Ферма"
+    icon: WHEAT
+    items:
+      WHEAT: 2.0
+      CARROT: 1.5
+      POTATO: 1.5
+      BEETROOT: 2.0
+      SUGAR_CANE: 1.5
+      PUMPKIN: 4.0
+      MELON_SLICE: 0.5
+      CACTUS: 1.5
+      NETHER_WART: 3.0
+      COCOA_BEANS: 2.0
+      APPLE: 3.0
+      BAMBOO: 0.3
+      KELP: 0.5
+  drops:
+    name: "Дроп и редкое"
+    icon: BLAZE_ROD
+    items:
+      ROTTEN_FLESH: 1.0
+      BONE: 2.0
+      STRING: 2.0
+      SPIDER_EYE: 2.0
+      GUNPOWDER: 4.0
+      SLIME_BALL: 5.0
+      LEATHER: 4.0
+      ENDER_PEARL: 10.0
+      BLAZE_ROD: 12.0
+      GHAST_TEAR: 25.0
+      PHANTOM_MEMBRANE: 20.0
+      SHULKER_SHELL: 150.0
+      WITHER_SKELETON_SKULL: 500.0
+      NETHER_STAR: 2500.0
+      TOTEM_OF_UNDYING: 300.0
+  ores:
+    name: "Руды"
+    icon: DIAMOND
+    items:
+      COAL: 3.0
+      RAW_COPPER: 2.0
+      COPPER_INGOT: 3.0
+      RAW_IRON: 6.0
+      IRON_INGOT: 8.0
+      RAW_GOLD: 10.0
+      GOLD_INGOT: 12.0
+      REDSTONE: 2.0
+      LAPIS_LAZULI: 3.0
+      QUARTZ: 3.0
+      DIAMOND: 60.0
+      EMERALD: 40.0
+      ANCIENT_DEBRIS: 250.0
+      NETHERITE_INGOT: 1200.0
